@@ -18,3 +18,7 @@ huggingface_cache/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local documents not included in the public repository
+/Assignment_2.pdf
+/Sentiment analysis of emoji fused.pdf
